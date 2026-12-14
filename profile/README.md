@@ -1,7 +1,5 @@
 ![Cover](assets/cover.png)
 
-# MaroArc
-
 <p align="center">
   <img src="assets/privacy.svg" width="184" height="44" alt="Privacy First" />
   <img src="assets/offline.svg" width="264" height="44" alt="Offline When Possible" />
@@ -24,3 +22,7 @@
 </p>
 
 ![Circuit divider](assets/footer.svg)
+
+MaroArc develops free applications for Windows and Android, with a focus on privacy and practical everyday use.
+
+Our applications are currently in development. Official releases, downloads, and documentation will be published here as each application becomes available.
