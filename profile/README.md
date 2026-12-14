@@ -1,15 +1,20 @@
 ![Cover](assets/cover.png)
 
 <p align="center">
-  <img src="assets/privacy.svg" width="184" height="44" alt="Privacy First" />
-  <img src="assets/offline.svg" width="264" height="44" alt="Offline When Possible" />
-  <img src="assets/no-bloat.svg" width="152" height="44" alt="No Bloat" />
-  <img src="assets/no-ads.svg" width="136" height="44" alt="No Ads" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/principles-1-light.svg"><img src="assets/principles-1-dark.svg" width="372" alt="Privacy First / Offline When Possible"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/principles-2-light.svg"><img src="assets/principles-2-dark.svg" width="372" alt="No Bloat / No Ads"></picture>
 </p>
 
 <p align="center">
-  <samp>─── &nbsp; TOOLS &amp; PLATFORMS &nbsp; ───</samp>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/status-light.svg"><img src="assets/status-dark.svg" width="326" alt="In development"></picture>
 </p>
+
+MaroArc develops free applications for Windows and Android, with a focus on privacy and practical everyday use.
+
+Our applications are currently in development. Official releases, downloads, and documentation will be published here as each application becomes available.
+
+<details>
+<summary><strong>Tools &amp; platforms</strong></summary>
 
 <p align="center">
   <img src="assets/dotnet.svg" width="96" height="44" alt=".NET" />
@@ -21,8 +26,6 @@
   <img src="assets/android.svg" width="124" height="44" alt="Android" />
 </p>
 
+</details>
+
 ![Circuit divider](assets/footer.svg)
-
-MaroArc develops free applications for Windows and Android, with a focus on privacy and practical everyday use.
-
-Our applications are currently in development. Official releases, downloads, and documentation will be published here as each application becomes available.
