@@ -60,13 +60,20 @@ Compare the file’s SHA-256 checksum with the value listed in the official rele
 <summary>View tools and platforms</summary>
 
 <p align="center">
-  <img src="assets/dotnet.svg" width="96" height="44" alt=".NET" />
+  <img src="assets/windows.svg" width="124" height="44" alt="Windows" />
   <img src="assets/csharp.svg" width="80" height="44" alt="C#" />
+  <img src="assets/dotnet.svg" width="96" height="44" alt=".NET" />
   <img src="assets/wpf.svg" width="88" height="44" alt="WPF" />
+  <img src="assets/xaml.svg" width="94" height="44" alt="XAML" />
+  <img src="assets/cpp.svg" width="86" height="44" alt="C++" />
+</p>
+
+<p align="center">
+  <img src="assets/android.svg" width="124" height="44" alt="Android" />
   <img src="assets/flutter.svg" width="110" height="44" alt="Flutter" />
   <img src="assets/dart.svg" width="96" height="44" alt="Dart" />
-  <img src="assets/windows.svg" width="124" height="44" alt="Windows" />
-  <img src="assets/android.svg" width="124" height="44" alt="Android" />
+  <img src="assets/kotlin.svg" width="110" height="44" alt="Kotlin" />
+  <img src="assets/jetpack-compose.svg" width="176" height="44" alt="Jetpack Compose" />
 </p>
 
 </details>
