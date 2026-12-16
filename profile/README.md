@@ -36,6 +36,8 @@ MaroArc apps will be free for personal and commercial use. Official downloads wi
 
 ## Contact & Support<img src="assets/section.svg" width="31" height="13" alt="" />
 
+Email [support@maroarc.com](mailto:support@maroarc.com).
+
 Each public release will list where to get help, report an issue, or send feedback for that app.
 
 ## Frequently Asked Questions<img src="assets/section.svg" width="31" height="13" alt="" />
