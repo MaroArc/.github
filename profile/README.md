@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover.webp"><source media="(prefers-color-scheme: light)" srcset="assets/cover-light.webp"><img src="assets/cover.webp" alt="MaroArc — Windows and Android privacy-first software"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover.avif"><source media="(prefers-color-scheme: light)" srcset="assets/cover-light.avif"><img src="assets/cover.avif" alt="MaroArc — Windows and Android privacy-first software"></picture>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/principles-1-light.svg"><img src="assets/principles-1-dark.svg" width="372" alt="Privacy First / Offline When Possible"></picture>
