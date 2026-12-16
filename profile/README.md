@@ -1,4 +1,4 @@
-![MaroArc — Windows and Android privacy-first software](assets/cover.webp)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover.webp"><source media="(prefers-color-scheme: light)" srcset="assets/cover-light.webp"><img src="assets/cover.webp" alt="MaroArc — Windows and Android privacy-first software"></picture>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/principles-1-light.svg"><img src="assets/principles-1-dark.svg" width="372" alt="Privacy First / Offline When Possible"></picture>
@@ -62,20 +62,20 @@ Compare the file’s SHA-256 checksum with the value listed in the official rele
 <summary>View tools and platforms</summary>
 
 <p align="center">
-  <img src="assets/windows.svg" width="124" height="44" alt="Windows" />
-  <img src="assets/csharp.svg" width="80" height="44" alt="C#" />
-  <img src="assets/dotnet.svg" width="96" height="44" alt=".NET" />
-  <img src="assets/wpf.svg" width="88" height="44" alt="WPF" />
-  <img src="assets/xaml.svg" width="94" height="44" alt="XAML" />
-  <img src="assets/cpp.svg" width="86" height="44" alt="C++" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/windows.svg"><source media="(prefers-color-scheme: light)" srcset="assets/windows-light.svg"><img src="assets/windows.svg" width="124" height="44" alt="Windows" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/csharp.svg"><source media="(prefers-color-scheme: light)" srcset="assets/csharp-light.svg"><img src="assets/csharp.svg" width="80" height="44" alt="C#" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dotnet.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dotnet-light.svg"><img src="assets/dotnet.svg" width="96" height="44" alt=".NET" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wpf.svg"><source media="(prefers-color-scheme: light)" srcset="assets/wpf-light.svg"><img src="assets/wpf.svg" width="88" height="44" alt="WPF" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/xaml.svg"><source media="(prefers-color-scheme: light)" srcset="assets/xaml-light.svg"><img src="assets/xaml.svg" width="94" height="44" alt="XAML" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpp.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cpp-light.svg"><img src="assets/cpp.svg" width="86" height="44" alt="C++" /></picture>
 </p>
 
 <p align="center">
-  <img src="assets/android.svg" width="124" height="44" alt="Android" />
-  <img src="assets/flutter.svg" width="110" height="44" alt="Flutter" />
-  <img src="assets/dart.svg" width="96" height="44" alt="Dart" />
-  <img src="assets/kotlin.svg" width="110" height="44" alt="Kotlin" />
-  <img src="assets/jetpack-compose.svg" width="176" height="44" alt="Jetpack Compose" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/android.svg"><source media="(prefers-color-scheme: light)" srcset="assets/android-light.svg"><img src="assets/android.svg" width="124" height="44" alt="Android" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/flutter.svg"><source media="(prefers-color-scheme: light)" srcset="assets/flutter-light.svg"><img src="assets/flutter.svg" width="110" height="44" alt="Flutter" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dart.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dart-light.svg"><img src="assets/dart.svg" width="96" height="44" alt="Dart" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/kotlin.svg"><source media="(prefers-color-scheme: light)" srcset="assets/kotlin-light.svg"><img src="assets/kotlin.svg" width="110" height="44" alt="Kotlin" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/jetpack-compose.svg"><source media="(prefers-color-scheme: light)" srcset="assets/jetpack-compose-light.svg"><img src="assets/jetpack-compose.svg" width="176" height="44" alt="Jetpack Compose" /></picture>
 </p>
 
 </details>
